@@ -1,6 +1,4 @@
-# Supported Clouds
-
-## Legend
+# Legend
 Image|Title|Description
 -|-|-
 ![Supported](assets/supported.png)|Supported|Experience works as expected in this environment
