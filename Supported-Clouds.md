@@ -3,14 +3,17 @@
 This page addresses the supportability of this experience across the numerous Microsoft clouds.
 
 * [Office 365](#Office-365)
+* [Azure](#Azure)
 * [Legend](#Legend)
 
 ## Office 365
-
 Commercial|GCC|GCC High|GCC DoD
 -|-|-|-
 ![Supported](assets/supported.png)|![Supported](assets/supported.png)|![Unknown](assets/supported.png)|![Unknown](assets/unknown-supported.png)
 
+
+## Azure
+This solution does not use any Azure components.
 
 ## Legend
 
