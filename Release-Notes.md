@@ -3,7 +3,12 @@ Cumulative improvements of the solution
 ## Version History
 Version|Published
 -|-
+[1.0.1](#v1.0.1) | April 11, 2022 
 [1.0.0](#v1.0.0) | May 28, 2021 
+
+## v1.0.1
+* Migrated to SharePoint Framework (SPFx) version 1.14
+* Initialized Icons in root component address issue with icons not always being visible.
 
 ## v1.0.0
 Initial roll out that includes:
